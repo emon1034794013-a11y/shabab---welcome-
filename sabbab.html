@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A New Journey | Shabhab</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ font-family:'Hind Siliguri',sans-serif;
+ background:#080b16;
+ color:white;
+ min-height:100vh;
+ overflow:hidden;
+}
+
+.bg{
+ position:fixed;
+ width:300px;
+ height:300px;
+ background:#643dff;
+ filter:blur(150px);
+ opacity:.3;
+ top:20%;
+ left:20%;
+ z-index:-1;
+}
+
+.page{
+ display:none;
+ min-height:100vh;
+ padding:30px 23px;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ flex-direction:column;
+ animation:show .7s ease;
+}
+
+.page.active{
+ display:flex;
+}
+
+@keyframes show{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.number{
+ color:#9b8aff;
+ letter-spacing:4px;
+ font-size:13px;
+ margin-bottom:25px;
+}
+
+h1{
+ font-size:35px;
+ line-height:1.5;
+ margin-bottom:20px;
+}
+
+h1 span{
+ color:#a78bfa;
+}
+
+p{
+ color:#c2c5d3;
+ font-size:17px;
+ line-height:1.9;
+ max-width:450px;
+}
+
+.icon{
+ font-size:65px;
+ margin-bottom:25px;
+}
+
+.card{
+ margin-top:25px;
+ padding:23px;
+ border:1px solid #38305f;
+ background:rgba(255,255,255,.04);
+ border-radius:20px;
+ max-width:420px;
+ width:100%;
+}
+
+button{
+ margin-top:35px;
+ padding:14px 35px;
+ border:0;
+ border-radius:30px;
+ background:linear-gradient(90deg,#7655ff,#a855f7);
+ color:white;
+ font-size:17px;
+ font-family:inherit;
+ cursor:pointer;
+ box-shadow:0 0 25px #7655ff55;
+}
+
+button:active{
+ transform:scale(.95);
+}
+
+.footer{
+ margin-top:35px;
+ font-size:12px;
+ color:#777b91;
+ letter-spacing:2px;
+}
+
+.highlight{
+ color:#c4b5fd;
+ font-weight:600;
+}
+
+.quote{
+ font-size:21px;
+ color:#ddd6fe;
+ line-height:1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- PAGE 1 -->
+
+<section class="page active" id="p1">
+
+<div class="number">01 — A NEW BEGINNING</div>
+
+<div class="icon">🚀</div>
+
+<h1>Hey <span>সাভাব!</span></h1>
+
+<p>
+তোমার জীবনের নতুন একটি অধ্যায়ে
+তোমাকে স্বাগতম।
+</p>
+
+<div class="card">
+<p>
+আজকের এই ছোট্ট আয়োজনটা
+শুধু তোমার জন্য।
+একটু সময় নিয়ে পুরোটা দেখো।
+</p>
+</div>
+
+<button onclick="nextPage()">শুরু করা যাক →</button>
+
+<div class="footer">A SPECIAL MESSAGE FOR YOU</div>
+
+</section>
+
+
+<!-- PAGE 2 -->
+
+<section class="page" id="p2">
+
+<div class="number">02 — CONGRATULATIONS</div>
+
+<div class="icon">🎉</div>
+
+<h1>অভিনন্দন <span>সাভাব!</span></h1>
+
+<p>
+ডিজিটাল মার্কেটিংয়ের জগতে
+তোমার নতুন যাত্রা শুরু করার জন্য
+রইল আন্তরিক অভিনন্দন।
+</p>
+
+<div class="card">
+<p>
+নতুন একটি পথ বেছে নিয়েছো।
+এখানে তোমার জন্য অপেক্ষা করছে
+নতুন অভিজ্ঞতা, নতুন জ্ঞান
+এবং নিজেকে গড়ে তোলার সুযোগ।
+</p>
+</div>
+
+<button onclick="nextPage()">পরের পৃষ্ঠা →</button>
+
+<div class="footer">YOUR JOURNEY STARTS NOW</div>
+
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="page" id="p3">
+
+<div class="number">03 — LEARNING MINDSET</div>
+
+<div class="icon">🧠</div>
+
+<h1>শেখার প্রতি <span>মনোযোগী হও</span></h1>
+
+<p>
+শুধু কাজ শুরু করলেই হবে না,
+কাজের প্রতিটি বিষয় মনোযোগ দিয়ে
+বোঝার চেষ্টা করতে হবে।
+</p>
+
+<div class="card">
+<p>
+✓ প্রতিদিন নতুন কিছু শেখো।<br>
+✓ কাজের ভুলগুলো থেকে শিক্ষা নাও।<br>
+✓ প্রশ্ন করতে কখনো দ্বিধা করো না।<br>
+✓ শেখা বিষয়গুলো বাস্তবে প্রয়োগ করো।
+</p>
+</div>
+
+<button onclick="nextPage()">আরও কিছু কথা →</button>
+
+<div class="footer">LEARN • PRACTICE • IMPROVE</div>
+
+</section>
+
+
+<!-- PAGE 4 -->
+
+<section class="page" id="p4">
+
+<div class="number">04 — THE REAL SECRET</div>
+
+<div class="icon">🔥</div>
+
+<h1>দক্ষতা তৈরি করো, <span>তাড়াহুড়ো নয়</span></h1>
+
+<p>
+শুরুতেই সবকিছু পারতে হবে,
+এমন কোনো কথা নেই।
+</p>
+
+<div class="card">
+<p class="quote">
+"সফলতা একদিনে আসে না,
+প্রতিদিনের ছোট ছোট
+উন্নতিই একসময় বড় সাফল্য তৈরি করে।"
+</p>
+</div>
+
+<p style="margin-top:25px">
+ধৈর্য ধরে কাজ শেখো।
+নিজের দক্ষতাকে এমন জায়গায় নিয়ে যাও,
+যেখানে তোমার কাজই তোমার পরিচয় হয়ে ওঠে।
+</p>
+
+<button onclick="nextPage()">শেষ বার্তা →</button>
+
+<div class="footer">STAY CONSISTENT</div>
+
+</section>
+
+
+<!-- PAGE 5 -->
+
+<section class="page" id="p5">
+
+<div class="number">05 — BEST WISHES</div>
+
+<div class="icon">🌟</div>
+
+<h1>তোমার জন্য <span>শুভকামনা</span></h1>
+
+<p>
+সাভাব, আশা করি তোমার এই নতুন
+যাত্রাটি সুন্দর ও সফল হোক।
+</p>
+
+<div class="card">
+<p>
+নিজের প্রতি বিশ্বাস রেখো,
+কাজের প্রতি আন্তরিক থেকো,
+আর শেখার আগ্রহ কখনো হারিয়ে ফেলো না।
+
+একদিন তোমার অর্জনগুলোই
+তোমার পরিশ্রমের গল্প বলবে।
+</p>
+</div>
+
+<h1 style="font-size:25px;margin-top:30px">
+Best Of Luck! ❤️
+</h1>
+
+<p>
+তোমার সুন্দর ভবিষ্যতের প্রত্যাশায়।
+</p>
+
+<button onclick="restart()">↻ আবার দেখো</button>
+
+<div class="footer">MADE WITH BEST WISHES</div>
+
+</section>
+
+
+<script>
+
+let current = 1;
+const total = 5;
+
+function nextPage(){
+
+ if(current < total){
+
+  document.getElementById("p"+current)
+  .classList.remove("active");
+
+  current++;
+
+  document.getElementById("p"+current)
+  .classList.add("active");
+
+ }
+
+}
+
+function restart(){
+
+ document.getElementById("p"+current)
+ .classList.remove("active");
+
+ current = 1;
+
+ document.getElementById("p1")
+ .classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
